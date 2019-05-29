@@ -8,6 +8,7 @@ A couple high level comments:
 - Don't commit commented out code
 - Don't use global variables that can be scoped local to functions
 - Don't commit binaries
+- Consider using raw strings
 
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
@@ -41,3 +42,4 @@ Just in terms of formatting and grammar your commits should be
 `Lab 1 completed.` => `Complete Lab 1`   
 `Built fib code to binary` => `Build fib code to binary`    
 
+### Consider using raw strings
