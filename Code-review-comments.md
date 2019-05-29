@@ -5,11 +5,14 @@
 A couple high level comments:
 - Fix PR description
 - Fix commit messages
+- Limit your number of commit messages to one or two
+- Don't forget to `git pull origin <branchname>` 
+- No need for a lab this short to use more than one or two commit messages, squash fix-up commits into one or two with 
 - Don't commit commented out code
 - Don't use global variables that can be scoped local to functions
 - Don't commit binaries
 - Consider using raw strings
-- It's probably quite hard to write a recursive solution when printing numbers and not just computing them (you will double print). Instead implement a solution using a `for` loop.
+- Consider using a loop instead of recursion 
 
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
@@ -38,10 +41,14 @@ Use `git rebase -i <COMMIT-HASH>` to rework your commits
 - Wrap the body at 80 characters
 - Use the body to explain what and why vs. how
 
-
 Just in terms of formatting and grammar your commits should be   
 `Lab 1 completed.` => `Complete Lab 1`   
 `Built fib code to binary` => `Build fib code to binary`    
+
+Limit your number of commit messages to one or two. If you have `fixup` commits use:
+`git commit --fixup <COMMIT-HASH>`, `git rebase -i --autosquash <PREVIOUS-COMMIT-HASH>` and `git push -f`
+
+Don't forget to `git pull origin <feature-branch>` seeing as you have clicked `Update branch` on github.com which effectively merges `master` into your feature branch `<feature-branch>` on the remote.
 
 ### Consider using raw strings
 
@@ -56,3 +63,7 @@ Consider using raw strings for readability instead of `"1\n1\n2\n3\n5\n8\n13\n"`
 13
 `
 ```
+
+### Loop instead of recursion
+
+It's probably quite hard to write a recursive solution when printing numbers and not just computing them (you will double print). Instead implement a solution using a `for` loop.
