@@ -13,6 +13,7 @@ A couple high level comments:
 - Don't commit binaries
 - Consider using raw strings
 - Consider using a loop instead of recursion 
+- Error strings should not be capitalised (see [official recommendations](https://github.com/golang/go/wiki/CodeReviewComments#error-strings))
 
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
