@@ -1,6 +1,6 @@
 ## Lab 1
 
-Canonical solution: https://goplay.space/#pku6xiv7R61
+Canonical solution: https://goplay.space/#ROAWI5Tpgxp
 
 ### Thank you for submitting your PR!
 
