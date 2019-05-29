@@ -18,7 +18,7 @@ func fib(n int) {
 ### Thank you for submitting your PR!
 
 A couple high level comments:
-- Fix PR description
+- Fix you PR description
 - Fix commit messages
 - Limit your number of commit messages to one or two
 - Don't forget to `git pull origin <branchname>` 
@@ -29,7 +29,8 @@ A couple high level comments:
 - Consider using raw strings
 - Consider using a loop instead of recursion 
 - Error strings should not be capitalised (see [official recommendations](https://github.com/golang/go/wiki/CodeReviewComments#error-strings))
-
+- Don't forget to pull from `origin`
+ 
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
 - You need to create a [new issue](https://github.com/anz-bank/go-course/issues/new) that you reference in your PR description:
@@ -61,9 +62,11 @@ Just in terms of formatting and grammar your commits should be
 `Lab 1 completed.` => `Complete Lab 1`   
 `Built fib code to binary` => `Build fib code to binary`    
 
-Limit your number of commit messages to one or two. If you have `fixup` commits use:
+### Limit the number of commits to one or two
+You can squash several exisiting commits into one with `git rebase -i <COMMIT-HASH>` and `git push -f`. For the future, if you have `fixup` commits use:
 `git commit --fixup <COMMIT-HASH>`, `git rebase -i --autosquash <PREVIOUS-COMMIT-HASH>` and `git push -f`
 
+### Don't forget to pull from `origin`
 Don't forget to `git pull origin <feature-branch>` seeing as you have clicked `Update branch` on github.com which effectively merges `master` into your feature branch `<feature-branch>` on the remote.
 
 ### Consider using raw strings
