@@ -43,3 +43,15 @@ Just in terms of formatting and grammar your commits should be
 `Built fib code to binary` => `Build fib code to binary`    
 
 ### Consider using raw strings
+
+Consider using raw strings for readability instead of `"1\n1\n2\n3\n5\n8\n13\n"`
+```go
+`1
+1
+2
+3
+5
+8
+13
+`
+```
