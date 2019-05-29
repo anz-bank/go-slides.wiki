@@ -34,7 +34,7 @@ A couple high level comments:
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
 - You need to create a [new issue](https://github.com/anz-bank/go-course/issues/new) that you reference in your PR description:
-`Fixes: #<ISSUE-NUMBER>` this means it will be automatically closed when the PR is merged.
+`Fixes: #<ISSUE-NUMBER>` means it will be automatically closed when the PR is merged.
 - Please also fill in `Changes proposed in this PR:`
 
 In your case that could look something like:
