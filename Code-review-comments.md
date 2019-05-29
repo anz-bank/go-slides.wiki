@@ -1,5 +1,7 @@
 ## Lab 1
 
+Canonical solution: https://goplay.space/#pku6xiv7R61
+
 ### Thank you for submitting your PR!
 
 A couple high level comments:
