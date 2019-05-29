@@ -2,6 +2,21 @@
 
 Canonical solution: https://goplay.space/#ROAWI5Tpgxp
 
+Helper for very convoluted code:
+```go
+func fib(n int) {
+	if n == 0 {
+		// print and return
+	}
+	sign := // 1 positive n ; -1 for negative n
+	n1, n2 := 1, sign
+	for j := 0; j < n*sign; j++ {
+		fmt.Fprintln(out, n1)
+		n1, n2 = n2, n1+sign*n2
+	}
+}
+```
+
 ### Thank you for submitting your PR!
 
 A couple high level comments:
