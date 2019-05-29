@@ -1,0 +1,43 @@
+## Lab 1
+
+### Thank you for submitting your PR!
+
+A couple high level comments:
+- Fix PR description
+- Fix commit messages
+- Don't commit commented out code
+- Don't use global variables that can be scoped local to functions
+- Don't commit binaries
+
+### PR description
+Please make sure you use proper Markdown in your PR description and fill it in accordingly:
+- You need to create a [new issue](https://github.com/anz-bank/go-course/issues/new) that you reference in your PR descrtiption:
+`Fixes: #<ISSUE-NUMBER>` this means it will be automatically closed when the PR is merged.
+- Please also fill in `Changes proposed in this PR:`
+
+In your case that could look something like:
+```
+Fixes #<ISSUE-NUMBER>
+
+Review of colleague's PR #<PR-NUMBER>
+
+#### Changes proposed in this PR:
+- Implement Lab1 Fibonacci numbers
+- Test Lab1
+```
+
+### Commit messages
+Use `git rebase -i <COMMIT-HASH>` to rework your commits
+
+- Separate subject from body with a blank line
+- Limit the subject line to 60 characters
+- Use the imperative mood in the subject line
+- Do not end the subject line with a period
+- Wrap the body at 80 characters
+- Use the body to explain what and why vs. how
+
+
+Just in terms of formatting and grammar your commits should be   
+`Lab 1 completed.` => `Complete Lab 1`   
+`Built fib code to binary` => `Build fib code to binary`    
+
