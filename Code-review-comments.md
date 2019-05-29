@@ -9,6 +9,7 @@ A couple high level comments:
 - Don't use global variables that can be scoped local to functions
 - Don't commit binaries
 - Consider using raw strings
+- It's probably quite hard to write a recursive solution when printing numbers and not just computing them (you will double print). Instead implement a solution using a `for` loop.
 
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
