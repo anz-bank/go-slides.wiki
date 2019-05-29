@@ -8,7 +8,7 @@ func fib(n int) {
 	if n == 0 {
 		// print and return
 	}
-	sign := // 1 positive n ; -1 for negative n
+	sign := // 1 for positive n ; -1 for negative n
 	n1, n2 := 1, sign
 	for j := 0; j < n*sign; j++ {
 		fmt.Fprintln(out, n1)
