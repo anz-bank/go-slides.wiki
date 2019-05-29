@@ -1,5 +1,3 @@
-## Lab 1
-
 Canonical solution: https://goplay.space/#ROAWI5Tpgxp
 
 Helper for very convoluted code:
