@@ -1,7 +1,7 @@
 ### Thank you for submitting your PR!
 
 A couple high level comments:
-- Don't mark PR with failing CI build as `Ready for review`
+- Don't label PR with failing CI build as `Ready for review`
 - Fix you PR description
 - Fix commit messages
 - Limit your number of commit messages to one or two
