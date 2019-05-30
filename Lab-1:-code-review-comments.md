@@ -2,7 +2,7 @@
 
 A couple high level comments:
 - Don't label PR with failing CI build as `Ready for review`
-- Fix your PR description
+- Fix your PR description (see below)
 - Fix commit messages
 - Limit your number of commit messages to one or two
 - Don't forget to `git pull origin FEATURE-BRANCH` after `Update branch`
