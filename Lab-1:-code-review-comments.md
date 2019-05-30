@@ -5,14 +5,12 @@ A couple high level comments:
 - Fix commit messages
 - Limit your number of commit messages to one or two
 - Don't forget to `git pull origin <branchname>` after `Update branch`
-- No need for a lab this short to use more than one or two commit messages, squash fix-up commits into one or two with 
 - Don't commit commented out code
 - Don't use global variables that can be scoped local to functions
 - Don't commit binaries
 - Consider using raw strings
 - Consider using a loop instead of recursion 
 - Error strings should not be capitalised (see [official recommendations](https://github.com/golang/go/wiki/CodeReviewComments#error-strings))
-- Don't forget to pull from `origin`
  
 ### PR description
 Please make sure you use proper Markdown in your PR description and fill it in accordingly:
