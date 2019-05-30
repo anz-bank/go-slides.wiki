@@ -1,7 +1,7 @@
 ### Thank you for submitting your PR!
 
 A couple high level comments (see below for details):
-- Don't label PR with failing CI build as `Ready for review`
+- Don't label your PR that is failing CI build as `Ready for review`
 - Fix your PR description
 - Fix commit messages
 - Limit your number of commit messages to one or two
@@ -31,6 +31,8 @@ Review of colleague's PR #<PR-NUMBER>
 ```
 
 ### Commit messages
+https://chris.beams.io/posts/git-commit/
+
 Use `git rebase -i COMMIT-HASH` to rework your commits
 
 - Separate subject from body with a blank line
@@ -52,7 +54,7 @@ Build fib code to binary
 ```
 
 ### Limit the number of commits to one or two
-You can squash several exisiting commits into one with `git rebase -i COMMIT-HASH` and `git push -f`. For the future, if you have `fixup` commits use:
+You can squash several existing commits into one with `git rebase -i COMMIT-HASH` and `git push -f`. For the future, if you have `fixup` commits use:
 ```sh
 git commit --fixup COMMIT-HASH
 git rebase -i --autosquash PREVIOUS-COMMIT-HASH
