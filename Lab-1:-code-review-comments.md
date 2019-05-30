@@ -1,9 +1,9 @@
 ### Thank you for submitting your PR!
 
-A couple high level comments:
+A couple high level comments (see below for details):
 - Don't label PR with failing CI build as `Ready for review`
-- Fix your PR description (see below)
-- Fix commit messages (see below)
+- Fix your PR description
+- Fix commit messages
 - Limit your number of commit messages to one or two
 - Don't forget to `git pull origin FEATURE-BRANCH` after `Update branch`
 - Don't commit commented out code
