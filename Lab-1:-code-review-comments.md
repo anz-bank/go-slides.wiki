@@ -1,6 +1,7 @@
 ### Thank you for submitting your PR!
 
 A couple high level comments:
+- Don't mark PRs with failing CI build as `Ready for Review`
 - Fix you PR description
 - Fix commit messages
 - Limit your number of commit messages to one or two
@@ -13,12 +14,12 @@ A couple high level comments:
 - Error strings should not be capitalised (see [official recommendations](https://github.com/golang/go/wiki/CodeReviewComments#error-strings))
  
 ### PR description
-Please make sure you use [proper Markdown](https://guides.github.com/features/mastering-markdown/) ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)) in your PR description and fill it in accordingly:
+Please make sure you use proper [Markdown](https://guides.github.com/features/mastering-markdown/) ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)) in your PR description and fill it in accordingly:
 - You need to create a [new issue](https://github.com/anz-bank/go-course/issues/new) that you reference in your PR description:
 `Fixes #<ISSUE-NUMBER>` means it will be automatically closed when the PR is merged.
 - Please also fill in `Changes proposed in this PR:`
 
-In your case that could look something like:
+This could look something like:
 ```
 Fixes #<ISSUE-NUMBER>
 
@@ -30,7 +31,7 @@ Review of colleague's PR #<PR-NUMBER>
 ```
 
 ### Commit messages
-Use `git rebase -i <COMMIT-HASH>` to rework your commits
+Use `git rebase -i COMMIT-HASH` to rework your commits
 
 - Separate subject from body with a blank line
 - Limit the subject line to 60 characters
@@ -39,16 +40,27 @@ Use `git rebase -i <COMMIT-HASH>` to rework your commits
 - Wrap the body at 80 characters
 - Use the body to explain what and why vs. how
 
-Just in terms of formatting and grammar your commits should be   
+Just in terms of formatting and grammar commits should be   
 `Lab 1 completed.` => `Complete Lab 1`   
 `Built fib code to binary` => `Build fib code to binary`    
 
 ### Limit the number of commits to one or two
-You can squash several exisiting commits into one with `git rebase -i <COMMIT-HASH>` and `git push -f`. For the future, if you have `fixup` commits use:
-`git commit --fixup <COMMIT-HASH>`, `git rebase -i --autosquash <PREVIOUS-COMMIT-HASH>` and `git push -f`
+You can squash several exisiting commits into one with `git rebase -i COMMIT-HASH` and `git push -f`. For the future, if you have `fixup` commits use:
+```sh
+git commit --fixup COMMIT-HASH
+git rebase -i --autosquash PREVIOUS-COMMIT-HASH
+git push -f
+```
 
 ### Don't forget to pull from `origin`
-Don't forget to `git pull origin <feature-branch>` seeing as you have clicked `Update branch` on github.com which effectively merges `master` into your feature branch `<feature-branch>` on the remote.
+Don't forget to `git pull origin FEATURE-BRANCH` after you have clicked `Update branch` on github.com which effectively merges `master` into your feature branch `FEATURE-BRANCH` on the remote. Alternatively to clicking the button you can:
+```
+git checkout master
+git pull upstream master # or just `git pull` if `master` is set to track `upstream/master`
+git checkout FEATURE-BRANCH
+git rebase master
+git push -f
+```
 
 ### Consider using raw strings
 
