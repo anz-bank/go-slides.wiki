@@ -5,7 +5,7 @@ A couple high level comments:
 - Fix your PR description
 - Fix commit messages
 - Limit your number of commit messages to one or two
-- Don't forget to `git pull origin <branchname>` after `Update branch`
+- Don't forget to `git pull origin FEATURE-BRANCH` after `Update branch`
 - Don't commit commented out code
 - Don't use global variables that can be scoped local to functions
 - Don't commit binaries
@@ -15,8 +15,8 @@ A couple high level comments:
  
 ### PR description
 Please make sure you use proper [Markdown](https://guides.github.com/features/mastering-markdown/) ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)) in your PR description and fill it in accordingly:
-- You need to create a [new issue](https://github.com/anz-bank/go-course/issues/new) that you reference in your PR description:
-`Fixes #<ISSUE-NUMBER>` means it will be automatically closed when the PR is merged.
+- You need to create a [new issue](https://github.com/anz-bank/go-course/issues/new) that you reference in your PR description:   
+    `Fixes #<ISSUE-NUMBER>` means it will be automatically closed when the PR is merged.
 - Please also fill in `Changes proposed in this PR:`
 
 This could look something like:
@@ -40,9 +40,16 @@ Use `git rebase -i COMMIT-HASH` to rework your commits
 - Wrap the body at 80 characters
 - Use the body to explain what and why vs. how
 
-Just in terms of formatting and grammar commits should be   
-`Lab 1 completed.` => `Complete Lab 1`   
-`Built fib code to binary` => `Build fib code to binary`    
+E.g. Change
+```
+Lab 1 completed.
+Built fib code to binary
+```
+to
+```
+Complete Lab 1
+Build fib code to binary
+```
 
 ### Limit the number of commits to one or two
 You can squash several exisiting commits into one with `git rebase -i COMMIT-HASH` and `git push -f`. For the future, if you have `fixup` commits use:
@@ -53,7 +60,7 @@ git push -f
 ```
 
 ### Don't forget to pull from `origin`
-Don't forget to `git pull origin FEATURE-BRANCH` after you have clicked `Update branch` on github.com which effectively merges `master` into your feature branch `FEATURE-BRANCH` on the remote. Alternatively to clicking the button you can:
+Don't forget to `git pull origin FEATURE-BRANCH` after you have clicked `Update branch` on github.com. Clicking `Update branch` merges `master` into your feature branch `FEATURE-BRANCH` on the remote. Alternatively to clicking the button you can run locally:
 ```
 git checkout master
 git pull upstream master # or just `git pull` if `master` is set to track `upstream/master`
